@@ -1,0 +1,41 @@
+# Build outputs bins
+Debug/
+Release/
+build/
+out/
+
+# Compiled binary and object files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.srec
+*.map
+*.list
+*.lst
+*.su
+*.cyclo
+*.a
+*.so
+*.dll
+*.exe
+
+# Settings Eclipse / STM32CubeIDE
+.metadata/
+.settings/
+*.launch
+.cproject.bak
+.project.bak
+
+# STM32CubeMX temporary files and backups
+*.ioc.bak
+.mxproject
+mx.scratch
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+*~
+*.swp
